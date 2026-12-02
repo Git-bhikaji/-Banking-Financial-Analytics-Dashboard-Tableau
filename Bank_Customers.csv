@@ -1,0 +1,501 @@
+customer_id,customer_name,age,gender,city,state,occupation,annual_income_inr,account_type,account_open_date,branch_id,account_balance_inr,customer_segment
+C00001,Ayaan Joshi,44,Other,Ahmedabad,Gujarat,Salaried,90000,Salary,2018-09-30,BR004,122780.17,Affluent
+C00002,Aadhya Patil,57,Female,Ahmedabad,Gujarat,Student,90000,Savings,2022-08-15,BR003,60638.81,Mass Market
+C00003,Reyansh Kadam,58,Male,Nashik,Maharashtra,Salaried,91316,Current,2022-04-17,BR008,50232.65,Mass Market
+C00004,Sai Pawar,45,Male,Hyderabad,Telangana,Business Owner,90000,Salary,2016-01-27,BR009,50383.36,Mass Market
+C00005,Aditya Singh,41,Female,Nagpur,Maharashtra,Salaried,90000,Salary,2017-02-22,BR012,18399.26,Mass Market
+C00006,Ira Kadam,30,Female,Indore,Madhya Pradesh,Salaried,90000,Savings,2016-06-26,BR013,94032.7,Mass Market
+C00007,Diya Verma,26,Female,Pune,Maharashtra,Self-Employed,90000,Salary,2022-12-08,BR003,236220.04,Affluent
+C00008,Ayaan Kulkarni,35,Male,Mumbai,Maharashtra,Business Owner,90000,Salary,2016-11-22,BR009,23393.22,Mass Market
+C00009,Diya Shah,30,Other,Hyderabad,Telangana,Business Owner,90000,Savings,2020-02-25,BR009,29120.72,Mass Market
+C00010,Sai Kadam,42,Other,Jaipur,Rajasthan,Professional,90000,Current,2022-10-31,BR008,57909.98,Mass Market
+C00011,Anika Reddy,30,Other,Nagpur,Maharashtra,Self-Employed,165835,Savings,2023-03-06,BR011,72345.04,Mass Market
+C00012,Ananya Singh,24,Male,Indore,Madhya Pradesh,Student,94126,Savings,2016-05-11,BR003,27538.08,Youth
+C00013,Ananya Shah,40,Other,Nashik,Maharashtra,Professional,90000,Current,2024-01-19,BR016,25271.97,Mass Market
+C00014,Ishaan Joshi,40,Female,Mysuru,Karnataka,Professional,90000,Current,2017-08-08,BR018,83875.99,Mass Market
+C00015,Saanvi Khan,36,Female,Chennai,Tamil Nadu,Salaried,90000,Current,2022-07-18,BR005,22408.2,Mass Market
+C00016,Arjun Mehta,28,Other,Chennai,Tamil Nadu,Self-Employed,90000,Salary,2017-03-25,BR014,170364.88,Affluent
+C00017,Sara Iyer,42,Other,Delhi,Delhi,Salaried,90000,Savings,2021-04-01,BR001,94775.59,Mass Market
+C00018,Ishaan Gupta,32,Female,Ahmedabad,Gujarat,Student,90000,Current,2022-01-08,BR010,119293.37,Affluent
+C00019,Ishaan Jadhav,51,Female,Mysuru,Karnataka,Salaried,99927,Savings,2024-02-05,BR017,37370.09,Mass Market
+C00020,Sara Rao,33,Female,Surat,Gujarat,Salaried,90000,Current,2023-03-02,BR005,159601.62,Affluent
+C00021,Sara Sharma,31,Other,Bengaluru,Karnataka,Student,90000,Savings,2024-09-24,BR011,30179.92,Mass Market
+C00022,Ayaan Patil,22,Female,Hyderabad,Telangana,Salaried,93609,Salary,2019-06-13,BR019,216423.42,Youth
+C00023,Anika Joshi,37,Female,Pune,Maharashtra,Salaried,103978,Savings,2016-10-10,BR016,97666.0,Mass Market
+C00024,Aadhya Shah,29,Other,Chennai,Tamil Nadu,Salaried,90000,Savings,2022-10-20,BR007,250303.45,Premium
+C00025,Diya Chougule,37,Other,Jaipur,Rajasthan,Salaried,141570,Fixed Deposit,2023-04-15,BR015,8993.02,Mass Market
+C00026,Riya Kadam,48,Female,Pune,Maharashtra,Salaried,90000,Savings,2016-03-27,BR019,57572.14,Mass Market
+C00027,Ayaan Deshmukh,39,Female,Nashik,Maharashtra,Salaried,90000,Current,2016-08-29,BR011,61344.6,Mass Market
+C00028,Reyansh Kadam,42,Female,Pune,Maharashtra,Self-Employed,134974,Savings,2021-06-11,BR019,48309.52,Mass Market
+C00029,Reyansh Kulkarni,27,Female,Delhi,Delhi,Self-Employed,90000,Salary,2020-07-25,BR014,152104.29,Affluent
+C00030,Vivaan Kulkarni,42,Female,Bengaluru,Karnataka,Self-Employed,90000,Savings,2024-03-05,BR013,110261.92,Affluent
+C00031,Reyansh Shah,39,Other,Jaipur,Rajasthan,Salaried,102002,Salary,2018-10-15,BR015,41704.22,Mass Market
+C00032,Aditya Chougule,33,Other,Nagpur,Maharashtra,Self-Employed,90000,Savings,2018-10-20,BR004,22678.85,Mass Market
+C00033,Aditya Reddy,41,Female,Mumbai,Maharashtra,Business Owner,90000,Savings,2016-03-01,BR014,73430.21,Mass Market
+C00034,Sai Singh,34,Female,Hyderabad,Telangana,Self-Employed,90000,Salary,2016-08-28,BR013,52233.73,Mass Market
+C00035,Aadhya Kadam,33,Other,Kolhapur,Maharashtra,Professional,90000,Salary,2019-03-14,BR016,64277.92,Mass Market
+C00036,Riya Kadam,43,Female,Nagpur,Maharashtra,Salaried,168957,Savings,2016-08-27,BR011,84091.62,Mass Market
+C00037,Sai Patil,41,Other,Mumbai,Maharashtra,Salaried,90000,Savings,2021-12-15,BR003,15756.1,Mass Market
+C00038,Ayaan Singh,37,Female,Indore,Madhya Pradesh,Salaried,90000,Current,2023-07-28,BR019,524706.16,Premium
+C00039,Aadhya Verma,35,Other,Nashik,Maharashtra,Business Owner,90000,Savings,2016-12-01,BR017,71127.59,Mass Market
+C00040,Ananya Reddy,22,Male,Bengaluru,Karnataka,Professional,112257,Savings,2024-01-12,BR013,133458.58,Youth
+C00041,Aditya Sharma,48,Male,Nagpur,Maharashtra,Business Owner,90000,Savings,2019-07-19,BR020,224635.74,Affluent
+C00042,Sara Iyer,19,Female,Delhi,Delhi,Professional,90000,Savings,2018-05-23,BR012,421832.88,Youth
+C00043,Sai Chougule,25,Other,Surat,Gujarat,Salaried,90000,Savings,2019-03-13,BR010,79199.17,Youth
+C00044,Aarav Kadam,31,Male,Delhi,Delhi,Professional,90000,Salary,2021-12-06,BR004,77253.72,Mass Market
+C00045,Anika Joshi,24,Male,Surat,Gujarat,Salaried,90000,Savings,2017-03-14,BR010,35047.54,Youth
+C00046,Ishaan Jadhav,58,Male,Delhi,Delhi,Salaried,90000,Savings,2023-09-16,BR009,56520.05,Mass Market
+C00047,Aadhya Iyer,48,Female,Surat,Gujarat,Professional,90000,Savings,2023-02-11,BR001,87725.5,Mass Market
+C00048,Sai Chougule,54,Other,Bengaluru,Karnataka,Student,90000,Current,2018-12-08,BR014,84770.86,Mass Market
+C00049,Arjun Kadam,41,Female,Chennai,Tamil Nadu,Salaried,92042,Savings,2023-10-01,BR012,27185.51,Mass Market
+C00050,Kabir Khan,20,Female,Delhi,Delhi,Self-Employed,90000,Savings,2016-06-20,BR012,92743.02,Youth
+C00051,Anika Pawar,41,Other,Nashik,Maharashtra,Student,90000,Current,2019-12-19,BR005,42445.67,Mass Market
+C00052,Sai Pawar,41,Female,Surat,Gujarat,Professional,90000,Salary,2024-12-20,BR006,41295.92,Mass Market
+C00053,Ayaan Iyer,62,Female,Jaipur,Rajasthan,Professional,90000,Salary,2020-08-13,BR004,28196.61,Mass Market
+C00054,Reyansh Chougule,46,Male,Mysuru,Karnataka,Retired,90000,Salary,2018-06-30,BR010,137264.87,Affluent
+C00055,Reyansh Singh,53,Male,Indore,Madhya Pradesh,Student,90000,Savings,2016-04-06,BR009,158055.4,Affluent
+C00056,Sara Singh,43,Other,Indore,Madhya Pradesh,Salaried,94101,Salary,2019-12-09,BR018,333512.09,Premium
+C00057,Sai Verma,34,Male,Bengaluru,Karnataka,Professional,90000,Savings,2018-12-05,BR002,35896.26,Mass Market
+C00058,Ananya Pawar,27,Other,Pune,Maharashtra,Business Owner,90000,Savings,2024-10-26,BR017,96078.57,Mass Market
+C00059,Vivaan Pawar,41,Female,Pune,Maharashtra,Self-Employed,94367,Current,2018-11-09,BR017,73895.08,Mass Market
+C00060,Reyansh Khan,56,Male,Surat,Gujarat,Retired,90000,Current,2024-04-27,BR003,644438.92,Premium
+C00061,Vihaan Nair,46,Other,Ahmedabad,Gujarat,Professional,90000,Current,2023-06-10,BR010,31047.89,Mass Market
+C00062,Anika Joshi,44,Female,Ahmedabad,Gujarat,Self-Employed,90000,Savings,2019-04-26,BR014,129469.47,Affluent
+C00063,Kiara Verma,44,Male,Ahmedabad,Gujarat,Professional,90000,Current,2017-12-13,BR013,37144.28,Mass Market
+C00064,Aadhya Verma,18,Other,Chennai,Tamil Nadu,Retired,90000,Savings,2018-05-10,BR011,145091.38,Youth
+C00065,Myra Mehta,40,Other,Hyderabad,Telangana,Self-Employed,90000,Current,2021-09-24,BR003,83997.7,Mass Market
+C00066,Aditya Reddy,43,Other,Kolhapur,Maharashtra,Self-Employed,90000,Current,2019-10-04,BR010,82700.43,Mass Market
+C00067,Ayaan More,38,Other,Nashik,Maharashtra,Retired,90000,Savings,2016-07-08,BR003,97365.76,Mass Market
+C00068,Saanvi More,45,Male,Hyderabad,Telangana,Self-Employed,108627,Current,2018-03-07,BR008,169912.97,Affluent
+C00069,Vihaan Pawar,20,Female,Nagpur,Maharashtra,Business Owner,90000,Savings,2024-06-02,BR006,110417.97,Youth
+C00070,Anika Reddy,44,Female,Kochi,Kerala,Professional,90000,Savings,2016-07-24,BR015,1594682.46,Premium
+C00071,Kiara Gupta,45,Male,Nagpur,Maharashtra,Retired,111810,Current,2022-04-08,BR020,156874.5,Affluent
+C00072,Ira Mehta,46,Other,Indore,Madhya Pradesh,Student,90000,Savings,2022-02-22,BR016,134211.93,Affluent
+C00073,Ishaan Jadhav,27,Male,Hyderabad,Telangana,Salaried,90000,Savings,2023-02-24,BR008,49598.17,Mass Market
+C00074,Ishaan Gupta,39,Male,Kolhapur,Maharashtra,Self-Employed,213856,Current,2018-08-18,BR018,16418.89,Mass Market
+C00075,Arjun Shah,46,Female,Pune,Maharashtra,Salaried,90000,Savings,2023-10-13,BR014,50133.99,Mass Market
+C00076,Reyansh Pawar,52,Male,Mysuru,Karnataka,Salaried,90000,Savings,2016-09-12,BR019,30878.15,Mass Market
+C00077,Saanvi More,28,Female,Jaipur,Rajasthan,Salaried,90000,Salary,2022-06-16,BR012,40770.2,Mass Market
+C00078,Anika Kadam,40,Other,Kolhapur,Maharashtra,Student,90000,Salary,2020-09-12,BR008,43421.92,Mass Market
+C00079,Saanvi Gupta,65,Other,Hyderabad,Telangana,Salaried,90000,Savings,2016-04-28,BR013,14470.77,Mass Market
+C00080,Kiara Kadam,40,Female,Jaipur,Rajasthan,Salaried,90000,Savings,2017-06-06,BR013,144631.83,Affluent
+C00081,Aadhya Joshi,27,Male,Delhi,Delhi,Business Owner,90000,Savings,2023-03-17,BR006,109533.95,Affluent
+C00082,Ananya Gupta,49,Male,Mumbai,Maharashtra,Salaried,90000,Savings,2021-02-05,BR009,55960.37,Mass Market
+C00083,Myra Sharma,31,Other,Kochi,Kerala,Professional,90000,Savings,2016-12-01,BR018,300247.79,Premium
+C00084,Aditya Patil,43,Female,Mumbai,Maharashtra,Professional,90000,Savings,2023-04-16,BR008,152403.91,Affluent
+C00085,Arjun More,65,Other,Nashik,Maharashtra,Retired,105646,Current,2018-09-04,BR004,21687.78,Mass Market
+C00086,Diya Mehta,31,Other,Delhi,Delhi,Professional,120186,Savings,2018-11-15,BR020,41517.26,Mass Market
+C00087,Kabir Kulkarni,43,Other,Jaipur,Rajasthan,Student,91679,Salary,2017-11-01,BR001,34837.71,Mass Market
+C00088,Saanvi Shah,37,Female,Surat,Gujarat,Salaried,90000,Current,2020-03-17,BR019,32224.74,Mass Market
+C00089,Kabir Rao,34,Female,Jaipur,Rajasthan,Retired,90000,Savings,2023-10-26,BR019,269933.0,Premium
+C00090,Diya Deshmukh,19,Other,Kochi,Kerala,Salaried,90000,Savings,2023-06-02,BR011,81193.66,Youth
+C00091,Aadhya Khan,56,Other,Mumbai,Maharashtra,Retired,90000,Salary,2017-03-08,BR015,185448.22,Affluent
+C00092,Ishaan Rao,38,Other,Jaipur,Rajasthan,Salaried,90000,Savings,2021-11-07,BR016,105839.89,Affluent
+C00093,Ananya Reddy,40,Female,Hyderabad,Telangana,Self-Employed,90000,Salary,2019-01-04,BR009,77330.34,Mass Market
+C00094,Kiara Singh,32,Male,Surat,Gujarat,Self-Employed,90000,Salary,2022-05-23,BR001,124206.97,Affluent
+C00095,Diya Iyer,58,Male,Hyderabad,Telangana,Retired,90000,Savings,2018-05-18,BR009,402893.16,Premium
+C00096,Aarav Jadhav,18,Female,Surat,Gujarat,Business Owner,90000,Salary,2022-03-26,BR003,117084.8,Youth
+C00097,Ayaan More,41,Other,Nashik,Maharashtra,Student,90000,Savings,2024-07-02,BR016,61914.04,Mass Market
+C00098,Saanvi Reddy,31,Male,Hyderabad,Telangana,Student,90000,Savings,2018-06-26,BR019,144304.61,Affluent
+C00099,Anika Gupta,42,Male,Bengaluru,Karnataka,Self-Employed,90000,Savings,2020-10-08,BR015,150193.52,Affluent
+C00100,Reyansh Gupta,41,Female,Kolhapur,Maharashtra,Salaried,93627,Savings,2024-02-02,BR018,121019.03,Affluent
+C00101,Myra Iyer,27,Other,Kochi,Kerala,Student,90000,Savings,2024-04-13,BR019,132964.16,Affluent
+C00102,Reyansh Nair,45,Female,Kochi,Kerala,Self-Employed,90000,Savings,2017-02-15,BR012,80327.07,Mass Market
+C00103,Ishaan Patil,54,Female,Nagpur,Maharashtra,Salaried,90000,Current,2017-06-02,BR018,113286.8,Affluent
+C00104,Myra Kulkarni,35,Female,Kolhapur,Maharashtra,Student,90000,Savings,2024-06-10,BR019,176137.72,Affluent
+C00105,Vivaan Iyer,48,Male,Kolhapur,Maharashtra,Self-Employed,93660,Savings,2018-01-25,BR004,207810.74,Affluent
+C00106,Vivaan Joshi,38,Female,Indore,Madhya Pradesh,Salaried,90000,Savings,2022-06-21,BR019,57055.89,Mass Market
+C00107,Aadhya Rao,42,Other,Kolhapur,Maharashtra,Salaried,90000,Savings,2022-04-04,BR020,79031.1,Mass Market
+C00108,Kabir Verma,45,Male,Nashik,Maharashtra,Student,90000,Savings,2020-12-18,BR010,390003.04,Premium
+C00109,Vihaan Shah,24,Other,Delhi,Delhi,Business Owner,90000,Current,2024-04-19,BR007,184700.1,Youth
+C00110,Anika Deshmukh,48,Female,Kolhapur,Maharashtra,Business Owner,90000,Savings,2017-12-12,BR001,120894.85,Affluent
+C00111,Vivaan Reddy,37,Male,Mysuru,Karnataka,Self-Employed,90000,Current,2019-04-07,BR010,77702.57,Mass Market
+C00112,Ishaan Verma,29,Other,Jaipur,Rajasthan,Retired,102366,Savings,2018-08-14,BR007,65013.75,Mass Market
+C00113,Ishaan Joshi,27,Female,Mysuru,Karnataka,Salaried,90000,Savings,2017-09-02,BR002,101757.23,Affluent
+C00114,Kabir Chougule,30,Female,Nagpur,Maharashtra,Student,90000,Current,2022-05-20,BR015,88871.77,Mass Market
+C00115,Sara Kadam,41,Male,Jaipur,Rajasthan,Salaried,90000,Savings,2019-01-20,BR015,50169.84,Mass Market
+C00116,Ananya Rao,41,Male,Pune,Maharashtra,Business Owner,90000,Salary,2024-03-27,BR001,23718.94,Mass Market
+C00117,Riya Sharma,28,Other,Pune,Maharashtra,Salaried,90000,Current,2022-06-14,BR009,93781.8,Mass Market
+C00118,Sara Chougule,57,Male,Delhi,Delhi,Salaried,95962,Salary,2021-04-11,BR006,64347.23,Mass Market
+C00119,Myra Khan,37,Male,Delhi,Delhi,Self-Employed,90000,Salary,2017-01-08,BR011,72055.32,Mass Market
+C00120,Aadhya More,34,Male,Bengaluru,Karnataka,Business Owner,90000,Salary,2019-09-12,BR013,37730.17,Mass Market
+C00121,Ananya Iyer,44,Male,Indore,Madhya Pradesh,Student,139108,Savings,2016-12-26,BR004,67036.46,Mass Market
+C00122,Anika Chougule,43,Male,Kochi,Kerala,Self-Employed,90000,Savings,2016-01-05,BR002,53051.78,Mass Market
+C00123,Ira Patil,40,Female,Nashik,Maharashtra,Self-Employed,90000,Current,2021-08-03,BR009,79074.12,Mass Market
+C00124,Myra Kulkarni,27,Female,Chennai,Tamil Nadu,Salaried,90000,Savings,2023-10-31,BR020,108923.23,Affluent
+C00125,Aarav Kadam,56,Male,Kochi,Kerala,Salaried,101478,Savings,2022-03-06,BR003,409440.13,Premium
+C00126,Vihaan Joshi,28,Male,Nashik,Maharashtra,Professional,96739,Salary,2021-03-05,BR010,84683.29,Mass Market
+C00127,Myra Reddy,66,Male,Chennai,Tamil Nadu,Student,90000,Savings,2021-05-30,BR018,37355.02,Mass Market
+C00128,Arjun Deshmukh,30,Male,Nagpur,Maharashtra,Self-Employed,90000,Salary,2021-09-12,BR014,48021.11,Mass Market
+C00129,Kabir Nair,28,Other,Bengaluru,Karnataka,Professional,90000,Savings,2016-01-11,BR019,96125.01,Mass Market
+C00130,Myra Khan,62,Male,Ahmedabad,Gujarat,Self-Employed,100985,Savings,2022-01-15,BR018,46095.8,Mass Market
+C00131,Reyansh Reddy,26,Other,Kochi,Kerala,Self-Employed,90000,Savings,2019-08-11,BR013,25433.27,Mass Market
+C00132,Myra Singh,61,Male,Nashik,Maharashtra,Retired,114541,Savings,2019-07-27,BR005,50244.66,Mass Market
+C00133,Ananya Kulkarni,18,Male,Hyderabad,Telangana,Professional,126074,Savings,2022-08-14,BR004,66727.21,Youth
+C00134,Aadhya Joshi,54,Female,Chennai,Tamil Nadu,Professional,90000,Savings,2017-08-13,BR016,45274.53,Mass Market
+C00135,Saanvi Deshmukh,38,Male,Kochi,Kerala,Professional,90000,Savings,2023-10-08,BR018,51018.71,Mass Market
+C00136,Myra Kadam,46,Female,Mysuru,Karnataka,Professional,90000,Current,2024-07-07,BR020,65257.51,Mass Market
+C00137,Ayaan Deshmukh,39,Male,Pune,Maharashtra,Salaried,90000,Current,2019-03-23,BR004,129222.62,Affluent
+C00138,Sai Nair,23,Female,Kochi,Kerala,Business Owner,90000,Salary,2020-12-22,BR002,203239.72,Youth
+C00139,Aadhya Joshi,42,Female,Bengaluru,Karnataka,Student,90000,Savings,2020-03-15,BR017,252943.54,Premium
+C00140,Sai Deshmukh,39,Other,Mysuru,Karnataka,Business Owner,114532,Salary,2017-11-27,BR013,77189.2,Mass Market
+C00141,Arjun Reddy,64,Male,Delhi,Delhi,Student,157225,Savings,2022-07-16,BR009,59923.78,Mass Market
+C00142,Kabir Kadam,50,Female,Hyderabad,Telangana,Salaried,90000,Savings,2021-03-20,BR003,218579.54,Affluent
+C00143,Aadhya Iyer,25,Male,Hyderabad,Telangana,Professional,90000,Fixed Deposit,2019-05-10,BR010,170542.46,Youth
+C00144,Ayaan Singh,18,Other,Nashik,Maharashtra,Professional,90000,Salary,2017-03-12,BR012,14308.57,Youth
+C00145,Saanvi Iyer,34,Female,Delhi,Delhi,Salaried,90000,Current,2016-03-30,BR019,243259.89,Affluent
+C00146,Kiara More,38,Male,Indore,Madhya Pradesh,Student,146640,Salary,2016-07-19,BR008,24243.86,Mass Market
+C00147,Kiara Iyer,18,Other,Delhi,Delhi,Retired,90000,Savings,2018-02-17,BR005,99434.3,Youth
+C00148,Kabir Chougule,37,Female,Ahmedabad,Gujarat,Salaried,90000,Current,2016-06-10,BR019,68098.06,Mass Market
+C00149,Ananya Pawar,21,Female,Bengaluru,Karnataka,Student,90000,Savings,2019-04-23,BR007,98054.49,Youth
+C00150,Sara Jadhav,25,Male,Nagpur,Maharashtra,Student,90000,Salary,2020-02-07,BR006,31339.33,Youth
+C00151,Ananya Kulkarni,37,Male,Kolhapur,Maharashtra,Professional,101248,Salary,2019-04-23,BR003,33237.01,Mass Market
+C00152,Saanvi Kadam,44,Male,Nagpur,Maharashtra,Student,90000,Savings,2023-08-02,BR003,38781.62,Mass Market
+C00153,Ira Khan,36,Other,Kochi,Kerala,Self-Employed,90000,Savings,2017-05-21,BR009,46961.37,Mass Market
+C00154,Vihaan Reddy,22,Male,Delhi,Delhi,Self-Employed,176415,Current,2020-03-01,BR001,75222.89,Youth
+C00155,Ayaan Deshmukh,28,Other,Delhi,Delhi,Professional,90000,Current,2022-11-03,BR015,66845.39,Mass Market
+C00156,Arjun Patil,35,Female,Surat,Gujarat,Student,90000,Current,2017-04-22,BR010,134055.1,Affluent
+C00157,Arjun Singh,31,Male,Hyderabad,Telangana,Salaried,90000,Savings,2022-01-10,BR012,58686.13,Mass Market
+C00158,Aadhya Verma,18,Other,Ahmedabad,Gujarat,Professional,90000,Current,2022-01-21,BR005,218272.47,Youth
+C00159,Kiara Pawar,59,Male,Surat,Gujarat,Self-Employed,90000,Savings,2021-06-27,BR002,115988.41,Affluent
+C00160,Diya Kulkarni,42,Other,Jaipur,Rajasthan,Salaried,325586,Savings,2018-08-25,BR012,179092.9,Affluent
+C00161,Saanvi Iyer,36,Female,Chennai,Tamil Nadu,Professional,90000,Current,2016-09-05,BR004,20228.4,Mass Market
+C00162,Kiara Sharma,40,Female,Indore,Madhya Pradesh,Retired,90000,Savings,2018-05-18,BR011,23439.95,Mass Market
+C00163,Aditya Kadam,29,Female,Nashik,Maharashtra,Professional,90000,Salary,2018-04-20,BR019,282014.37,Premium
+C00164,Arjun Rao,49,Female,Nashik,Maharashtra,Retired,90000,Savings,2024-09-06,BR009,238937.03,Affluent
+C00165,Ishaan Mehta,39,Female,Indore,Madhya Pradesh,Professional,90000,Fixed Deposit,2022-01-21,BR001,247335.07,Affluent
+C00166,Riya Gupta,45,Female,Nagpur,Maharashtra,Salaried,90000,Salary,2018-09-01,BR006,62801.17,Mass Market
+C00167,Vihaan Deshmukh,26,Male,Kolhapur,Maharashtra,Salaried,90000,Salary,2021-11-24,BR015,153421.15,Affluent
+C00168,Sara Reddy,62,Other,Kochi,Kerala,Salaried,90000,Current,2021-01-25,BR002,114734.43,Affluent
+C00169,Kabir Chougule,29,Other,Jaipur,Rajasthan,Student,90000,Salary,2021-11-05,BR001,45528.09,Mass Market
+C00170,Vihaan More,26,Other,Mumbai,Maharashtra,Professional,90000,Salary,2020-10-12,BR015,37618.07,Mass Market
+C00171,Aditya Joshi,41,Male,Pune,Maharashtra,Professional,90000,Savings,2017-08-30,BR020,60405.87,Mass Market
+C00172,Kiara Jadhav,26,Male,Ahmedabad,Gujarat,Business Owner,90000,Current,2020-04-09,BR015,133828.31,Affluent
+C00173,Vihaan Kadam,44,Other,Chennai,Tamil Nadu,Business Owner,90000,Savings,2023-11-14,BR007,79178.96,Mass Market
+C00174,Ira Singh,47,Male,Mysuru,Karnataka,Self-Employed,90000,Savings,2019-10-20,BR004,112948.6,Affluent
+C00175,Arjun More,29,Female,Bengaluru,Karnataka,Self-Employed,90000,Current,2020-03-13,BR003,39711.36,Mass Market
+C00176,Diya Joshi,18,Other,Indore,Madhya Pradesh,Salaried,90000,Savings,2024-05-07,BR002,75998.43,Youth
+C00177,Vihaan Pawar,41,Male,Delhi,Delhi,Professional,90000,Current,2023-07-07,BR014,121889.96,Affluent
+C00178,Kiara Nair,18,Male,Indore,Madhya Pradesh,Professional,90000,Savings,2019-03-24,BR004,27755.44,Youth
+C00179,Ayaan Kulkarni,29,Male,Delhi,Delhi,Self-Employed,90000,Savings,2021-05-29,BR018,36741.76,Mass Market
+C00180,Aadhya Kadam,33,Other,Bengaluru,Karnataka,Salaried,104136,Savings,2018-07-15,BR020,46096.23,Mass Market
+C00181,Ishaan Sharma,48,Female,Ahmedabad,Gujarat,Business Owner,90000,Savings,2023-05-18,BR009,111730.31,Affluent
+C00182,Aarav Mehta,56,Female,Jaipur,Rajasthan,Student,90000,Salary,2019-12-08,BR019,38657.02,Mass Market
+C00183,Aarav Deshmukh,45,Other,Ahmedabad,Gujarat,Self-Employed,90000,Savings,2023-02-06,BR017,98411.87,Mass Market
+C00184,Diya Nair,30,Other,Nashik,Maharashtra,Salaried,90000,Savings,2017-10-06,BR011,64566.97,Mass Market
+C00185,Arjun Mehta,53,Other,Kochi,Kerala,Professional,90000,Current,2016-08-03,BR002,95806.15,Mass Market
+C00186,Myra Rao,32,Male,Ahmedabad,Gujarat,Salaried,90000,Savings,2020-10-02,BR014,51738.29,Mass Market
+C00187,Aadhya Kulkarni,43,Male,Kolhapur,Maharashtra,Salaried,90000,Savings,2019-11-14,BR019,92209.63,Mass Market
+C00188,Saanvi Rao,64,Female,Hyderabad,Telangana,Self-Employed,96675,Savings,2018-06-22,BR001,56341.19,Mass Market
+C00189,Ishaan Nair,53,Male,Nashik,Maharashtra,Salaried,90000,Savings,2017-07-16,BR004,14321.26,Mass Market
+C00190,Saanvi Kadam,24,Other,Mumbai,Maharashtra,Self-Employed,90000,Savings,2017-06-13,BR008,55203.92,Youth
+C00191,Aditya Singh,38,Other,Chennai,Tamil Nadu,Self-Employed,150548,Current,2019-12-21,BR002,94991.42,Mass Market
+C00192,Riya Pawar,35,Other,Mysuru,Karnataka,Salaried,94482,Salary,2019-07-06,BR013,12470.13,Mass Market
+C00193,Aarav Gupta,41,Female,Jaipur,Rajasthan,Business Owner,91489,Savings,2020-07-17,BR020,22407.05,Mass Market
+C00194,Aadhya Kulkarni,52,Female,Hyderabad,Telangana,Retired,90000,Salary,2016-12-26,BR014,52458.08,Mass Market
+C00195,Ananya Reddy,46,Male,Delhi,Delhi,Self-Employed,208747,Savings,2019-06-24,BR006,84583.37,Mass Market
+C00196,Reyansh Khan,41,Male,Pune,Maharashtra,Self-Employed,90000,Savings,2021-09-19,BR005,37053.74,Mass Market
+C00197,Kiara Joshi,48,Other,Nashik,Maharashtra,Salaried,90000,Savings,2017-12-11,BR003,77439.56,Mass Market
+C00198,Riya Verma,31,Male,Nagpur,Maharashtra,Professional,90000,Current,2021-03-15,BR019,95504.6,Mass Market
+C00199,Ananya Joshi,51,Male,Ahmedabad,Gujarat,Business Owner,90000,Current,2023-01-13,BR003,58929.67,Mass Market
+C00200,Riya Patil,25,Male,Hyderabad,Telangana,Self-Employed,90000,Savings,2019-01-30,BR017,98897.61,Youth
+C00201,Diya Nair,47,Female,Pune,Maharashtra,Salaried,90000,Savings,2016-08-21,BR003,146632.5,Affluent
+C00202,Anika Patil,55,Male,Delhi,Delhi,Business Owner,90000,Savings,2022-07-05,BR019,328219.1,Premium
+C00203,Arjun Patil,27,Male,Ahmedabad,Gujarat,Salaried,90000,Current,2021-08-15,BR004,17624.12,Mass Market
+C00204,Aditya Jadhav,57,Other,Kochi,Kerala,Professional,90000,Savings,2024-01-04,BR006,69949.74,Mass Market
+C00205,Sara Jadhav,41,Other,Mumbai,Maharashtra,Salaried,90000,Savings,2020-12-04,BR006,517415.54,Premium
+C00206,Ananya Rao,39,Female,Bengaluru,Karnataka,Salaried,90000,Savings,2020-08-01,BR011,130693.91,Affluent
+C00207,Kabir Iyer,44,Other,Pune,Maharashtra,Salaried,90000,Current,2020-05-02,BR020,38856.1,Mass Market
+C00208,Arjun Khan,44,Male,Indore,Madhya Pradesh,Salaried,168571,Savings,2023-06-11,BR013,214558.14,Affluent
+C00209,Anika Singh,58,Other,Nagpur,Maharashtra,Business Owner,90000,Salary,2019-06-22,BR011,33134.03,Mass Market
+C00210,Sara Deshmukh,36,Other,Indore,Madhya Pradesh,Salaried,90000,Current,2024-04-14,BR014,175492.79,Affluent
+C00211,Reyansh Gupta,18,Male,Chennai,Tamil Nadu,Salaried,138864,Savings,2018-01-08,BR007,64446.69,Youth
+C00212,Vihaan Jadhav,32,Other,Nashik,Maharashtra,Professional,90000,Savings,2019-04-26,BR017,19459.97,Mass Market
+C00213,Arjun Rao,48,Male,Mumbai,Maharashtra,Business Owner,90000,Salary,2022-12-06,BR005,26056.73,Mass Market
+C00214,Sai Chougule,21,Female,Nagpur,Maharashtra,Salaried,90000,Current,2023-01-02,BR014,277955.75,Youth
+C00215,Kiara Nair,34,Other,Bengaluru,Karnataka,Business Owner,90000,Savings,2020-12-24,BR015,60078.39,Mass Market
+C00216,Myra Shah,34,Male,Nashik,Maharashtra,Self-Employed,90000,Savings,2024-10-17,BR019,70021.95,Mass Market
+C00217,Sara Jadhav,34,Male,Hyderabad,Telangana,Self-Employed,90000,Savings,2020-04-13,BR006,320989.88,Premium
+C00218,Vivaan More,52,Male,Indore,Madhya Pradesh,Salaried,90000,Current,2018-10-21,BR018,30175.31,Mass Market
+C00219,Kabir Deshmukh,71,Female,Surat,Gujarat,Salaried,90000,Salary,2017-05-25,BR009,73949.92,Mass Market
+C00220,Aditya Reddy,37,Male,Hyderabad,Telangana,Professional,90000,Savings,2020-11-26,BR012,65154.18,Mass Market
+C00221,Diya Reddy,30,Male,Surat,Gujarat,Salaried,90000,Savings,2021-08-18,BR003,71239.12,Mass Market
+C00222,Ananya Joshi,30,Female,Bengaluru,Karnataka,Salaried,90000,Savings,2017-02-09,BR002,79629.84,Mass Market
+C00223,Myra Chougule,34,Other,Kolhapur,Maharashtra,Professional,136926,Savings,2017-07-22,BR001,8771.16,Mass Market
+C00224,Anika Rao,52,Other,Surat,Gujarat,Salaried,118817,Savings,2017-09-04,BR014,13922.87,Mass Market
+C00225,Vivaan Reddy,33,Male,Pune,Maharashtra,Student,90000,Savings,2017-05-14,BR020,23718.03,Mass Market
+C00226,Kiara Kadam,27,Female,Hyderabad,Telangana,Salaried,90000,Salary,2021-08-09,BR017,297097.71,Premium
+C00227,Aarav Rao,50,Male,Delhi,Delhi,Salaried,120494,Savings,2020-10-24,BR008,130266.5,Affluent
+C00228,Sara Khan,23,Female,Delhi,Delhi,Self-Employed,90000,Current,2016-12-16,BR017,108174.36,Youth
+C00229,Aarav Singh,22,Male,Chennai,Tamil Nadu,Self-Employed,90000,Fixed Deposit,2022-03-19,BR002,60339.35,Youth
+C00230,Aarav Khan,33,Female,Ahmedabad,Gujarat,Self-Employed,90000,Savings,2024-05-19,BR012,104340.06,Affluent
+C00231,Riya Gupta,33,Female,Nashik,Maharashtra,Student,113281,Current,2024-08-26,BR002,30796.28,Mass Market
+C00232,Ira More,46,Other,Bengaluru,Karnataka,Self-Employed,90000,Salary,2017-12-18,BR006,57088.78,Mass Market
+C00233,Vivaan Nair,42,Female,Kochi,Kerala,Salaried,90000,Current,2021-02-17,BR002,153157.43,Affluent
+C00234,Sara Singh,35,Other,Kochi,Kerala,Salaried,90000,Savings,2019-06-24,BR016,169262.73,Affluent
+C00235,Diya Patil,28,Other,Kolhapur,Maharashtra,Salaried,90000,Current,2019-03-17,BR011,21050.86,Mass Market
+C00236,Ira Singh,45,Male,Kolhapur,Maharashtra,Salaried,90000,Savings,2020-06-26,BR006,297698.15,Premium
+C00237,Sara Iyer,18,Female,Hyderabad,Telangana,Student,152215,Savings,2024-12-09,BR014,86579.12,Youth
+C00238,Anika Nair,36,Male,Pune,Maharashtra,Self-Employed,90000,Fixed Deposit,2018-01-09,BR004,100640.38,Affluent
+C00239,Kiara Pawar,37,Female,Pune,Maharashtra,Salaried,109843,Savings,2020-12-31,BR015,80128.12,Mass Market
+C00240,Kiara Pawar,39,Male,Bengaluru,Karnataka,Self-Employed,90000,Current,2019-12-15,BR002,69873.62,Mass Market
+C00241,Sai Sharma,42,Female,Pune,Maharashtra,Business Owner,90000,Savings,2021-10-02,BR020,24870.85,Mass Market
+C00242,Ayaan Khan,47,Male,Ahmedabad,Gujarat,Student,90000,Savings,2016-10-02,BR013,63121.29,Mass Market
+C00243,Diya Khan,38,Male,Delhi,Delhi,Salaried,90000,Savings,2021-01-16,BR003,47486.1,Mass Market
+C00244,Ishaan Reddy,27,Female,Delhi,Delhi,Salaried,90000,Savings,2019-07-11,BR001,33433.1,Mass Market
+C00245,Vihaan Iyer,43,Male,Jaipur,Rajasthan,Salaried,90000,Savings,2022-04-19,BR015,166595.59,Affluent
+C00246,Reyansh Kulkarni,44,Female,Nashik,Maharashtra,Professional,90000,Savings,2021-07-04,BR003,160516.62,Affluent
+C00247,Ananya Khan,59,Other,Hyderabad,Telangana,Salaried,104600,Current,2016-12-25,BR003,16769.22,Mass Market
+C00248,Sai Khan,21,Other,Chennai,Tamil Nadu,Self-Employed,90000,Salary,2017-10-07,BR008,74672.92,Youth
+C00249,Myra Sharma,44,Male,Pune,Maharashtra,Professional,90000,Salary,2018-08-27,BR018,84915.63,Mass Market
+C00250,Arjun Rao,28,Female,Delhi,Delhi,Salaried,90000,Salary,2022-03-09,BR003,23734.17,Mass Market
+C00251,Sara Pawar,25,Male,Kolhapur,Maharashtra,Self-Employed,90000,Current,2021-05-14,BR019,33500.02,Youth
+C00252,Ira Chougule,51,Other,Pune,Maharashtra,Salaried,90000,Savings,2016-10-30,BR017,600732.88,Premium
+C00253,Riya Mehta,44,Female,Bengaluru,Karnataka,Salaried,90000,Salary,2022-03-08,BR014,36802.23,Mass Market
+C00254,Sara Joshi,47,Male,Chennai,Tamil Nadu,Professional,90000,Savings,2017-05-23,BR006,80628.53,Mass Market
+C00255,Sara Nair,71,Female,Nagpur,Maharashtra,Salaried,90000,Current,2019-11-18,BR009,183398.87,Affluent
+C00256,Kabir Rao,28,Other,Nashik,Maharashtra,Business Owner,90000,Current,2017-05-27,BR003,301534.74,Premium
+C00257,Arjun Mehta,29,Other,Chennai,Tamil Nadu,Business Owner,162242,Current,2022-07-06,BR020,128823.89,Affluent
+C00258,Vivaan Sharma,30,Female,Jaipur,Rajasthan,Professional,90000,Savings,2022-04-27,BR002,159220.22,Affluent
+C00259,Riya Pawar,46,Other,Ahmedabad,Gujarat,Student,90000,Savings,2018-05-13,BR001,40875.67,Mass Market
+C00260,Kabir More,34,Female,Hyderabad,Telangana,Professional,90000,Savings,2023-03-14,BR013,120154.98,Affluent
+C00261,Ira Pawar,40,Male,Kolhapur,Maharashtra,Self-Employed,90000,Current,2017-10-09,BR015,99127.11,Mass Market
+C00262,Ananya Khan,45,Male,Nashik,Maharashtra,Salaried,90000,Savings,2024-01-21,BR005,173620.05,Affluent
+C00263,Ayaan Chougule,48,Female,Kochi,Kerala,Salaried,90000,Current,2019-07-31,BR009,69138.53,Mass Market
+C00264,Saanvi Rao,18,Male,Hyderabad,Telangana,Salaried,90000,Savings,2019-04-03,BR008,86348.8,Youth
+C00265,Ananya Shah,41,Female,Indore,Madhya Pradesh,Professional,90000,Salary,2022-06-24,BR016,30796.45,Mass Market
+C00266,Aarav Deshmukh,51,Male,Chennai,Tamil Nadu,Self-Employed,90000,Salary,2021-07-30,BR017,126146.67,Affluent
+C00267,Vivaan Patil,38,Male,Hyderabad,Telangana,Professional,90000,Savings,2019-12-16,BR016,154914.25,Affluent
+C00268,Kabir Kadam,31,Female,Delhi,Delhi,Professional,90000,Current,2021-04-11,BR004,50522.79,Mass Market
+C00269,Saanvi Khan,32,Female,Mysuru,Karnataka,Salaried,90000,Savings,2020-02-07,BR013,87352.51,Mass Market
+C00270,Kabir Deshmukh,31,Male,Mumbai,Maharashtra,Business Owner,119451,Savings,2022-03-16,BR017,35750.31,Mass Market
+C00271,Kiara Kulkarni,35,Female,Hyderabad,Telangana,Student,90000,Savings,2022-12-27,BR004,232717.91,Affluent
+C00272,Diya Joshi,40,Female,Mysuru,Karnataka,Salaried,105610,Fixed Deposit,2022-04-03,BR020,22282.38,Mass Market
+C00273,Arjun Gupta,41,Male,Chennai,Tamil Nadu,Self-Employed,97664,Savings,2016-06-08,BR017,78106.39,Mass Market
+C00274,Ananya Rao,51,Male,Hyderabad,Telangana,Salaried,90000,Salary,2017-07-26,BR006,225816.49,Affluent
+C00275,Riya Gupta,67,Other,Mysuru,Karnataka,Professional,90000,Salary,2019-05-10,BR017,51205.28,Mass Market
+C00276,Aarav Khan,56,Male,Chennai,Tamil Nadu,Self-Employed,142737,Current,2021-04-29,BR004,48132.46,Mass Market
+C00277,Aarav Rao,32,Male,Mysuru,Karnataka,Business Owner,90000,Salary,2024-02-18,BR009,24945.27,Mass Market
+C00278,Ayaan Patil,26,Other,Ahmedabad,Gujarat,Student,90000,Salary,2022-06-23,BR016,39567.44,Mass Market
+C00279,Saanvi Joshi,37,Other,Nagpur,Maharashtra,Self-Employed,90000,Current,2024-09-07,BR008,252811.74,Premium
+C00280,Aarav Chougule,25,Male,Mumbai,Maharashtra,Business Owner,102886,Current,2018-02-20,BR014,61624.14,Youth
+C00281,Kiara More,37,Other,Nagpur,Maharashtra,Self-Employed,90000,Savings,2021-08-17,BR002,29786.85,Mass Market
+C00282,Myra Jadhav,42,Male,Jaipur,Rajasthan,Salaried,90000,Savings,2019-08-24,BR011,108440.94,Affluent
+C00283,Diya Iyer,41,Other,Nagpur,Maharashtra,Self-Employed,231055,Savings,2022-02-15,BR016,43906.08,Mass Market
+C00284,Ayaan Nair,31,Male,Nashik,Maharashtra,Professional,90000,Savings,2019-05-07,BR007,46892.75,Mass Market
+C00285,Anika Iyer,29,Male,Jaipur,Rajasthan,Student,115146,Savings,2019-11-29,BR004,227841.02,Affluent
+C00286,Diya Joshi,30,Male,Delhi,Delhi,Business Owner,90000,Savings,2020-06-04,BR002,106631.31,Affluent
+C00287,Ishaan More,30,Female,Kolhapur,Maharashtra,Professional,90000,Savings,2020-12-16,BR007,86020.28,Mass Market
+C00288,Ishaan Joshi,18,Female,Indore,Madhya Pradesh,Self-Employed,140242,Salary,2023-10-22,BR020,307645.1,Youth
+C00289,Sara Reddy,30,Other,Jaipur,Rajasthan,Business Owner,90000,Savings,2023-07-06,BR008,91921.69,Mass Market
+C00290,Vihaan Joshi,42,Female,Mumbai,Maharashtra,Salaried,90000,Savings,2021-04-18,BR018,365186.56,Premium
+C00291,Myra Shah,35,Male,Surat,Gujarat,Salaried,90000,Current,2021-05-02,BR011,24259.04,Mass Market
+C00292,Riya Reddy,28,Other,Kolhapur,Maharashtra,Business Owner,90000,Salary,2017-01-01,BR002,307320.45,Premium
+C00293,Vivaan Singh,31,Male,Surat,Gujarat,Professional,90000,Savings,2017-12-21,BR006,72175.92,Mass Market
+C00294,Vivaan Sharma,53,Male,Surat,Gujarat,Student,240340,Salary,2019-03-31,BR019,47825.06,Mass Market
+C00295,Ira Kadam,31,Other,Delhi,Delhi,Salaried,106328,Fixed Deposit,2019-03-11,BR016,126186.11,Affluent
+C00296,Ishaan Shah,62,Female,Surat,Gujarat,Professional,90000,Salary,2021-04-01,BR011,54861.46,Mass Market
+C00297,Sai Sharma,45,Other,Nagpur,Maharashtra,Student,110170,Current,2024-01-22,BR011,140981.75,Affluent
+C00298,Sai Rao,44,Other,Kochi,Kerala,Salaried,107653,Current,2018-03-02,BR013,186360.17,Affluent
+C00299,Vihaan Mehta,55,Female,Indore,Madhya Pradesh,Self-Employed,90000,Savings,2020-06-29,BR016,63978.7,Mass Market
+C00300,Ayaan Chougule,39,Male,Bengaluru,Karnataka,Professional,116259,Savings,2020-04-20,BR011,38042.2,Mass Market
+C00301,Diya Reddy,42,Female,Kolhapur,Maharashtra,Business Owner,90000,Current,2018-12-07,BR004,74831.62,Mass Market
+C00302,Kabir Kulkarni,54,Other,Hyderabad,Telangana,Salaried,90000,Savings,2021-08-20,BR010,75898.28,Mass Market
+C00303,Myra Joshi,20,Male,Bengaluru,Karnataka,Business Owner,90259,Savings,2017-07-01,BR020,122563.84,Youth
+C00304,Anika Shah,66,Female,Bengaluru,Karnataka,Self-Employed,90000,Savings,2021-04-12,BR020,87144.27,Mass Market
+C00305,Diya Deshmukh,41,Other,Indore,Madhya Pradesh,Student,142571,Savings,2021-12-03,BR004,67762.46,Mass Market
+C00306,Riya Kadam,41,Female,Mumbai,Maharashtra,Retired,90000,Salary,2018-04-08,BR006,84904.92,Mass Market
+C00307,Reyansh Verma,32,Male,Bengaluru,Karnataka,Retired,90000,Savings,2023-08-18,BR003,172629.92,Affluent
+C00308,Arjun Jadhav,24,Male,Surat,Gujarat,Self-Employed,90000,Salary,2021-01-31,BR015,41768.73,Youth
+C00309,Aarav Singh,53,Male,Delhi,Delhi,Salaried,90000,Savings,2019-06-16,BR001,46763.7,Mass Market
+C00310,Diya Deshmukh,42,Other,Jaipur,Rajasthan,Salaried,141639,Savings,2020-10-01,BR002,69383.18,Mass Market
+C00311,Vivaan Nair,30,Male,Surat,Gujarat,Professional,168490,Fixed Deposit,2021-04-17,BR006,22961.84,Mass Market
+C00312,Aadhya Khan,18,Male,Kochi,Kerala,Salaried,90000,Current,2024-03-06,BR015,48940.31,Youth
+C00313,Anika Joshi,24,Other,Indore,Madhya Pradesh,Professional,90000,Savings,2016-11-24,BR012,88879.84,Youth
+C00314,Arjun Reddy,30,Female,Pune,Maharashtra,Salaried,90000,Savings,2021-12-06,BR001,146967.37,Affluent
+C00315,Anika Singh,46,Female,Kolhapur,Maharashtra,Self-Employed,90000,Current,2020-10-03,BR008,320394.91,Premium
+C00316,Vihaan Patil,24,Other,Hyderabad,Telangana,Salaried,90000,Savings,2024-02-17,BR014,42044.07,Youth
+C00317,Ayaan Shah,37,Female,Delhi,Delhi,Student,90000,Salary,2016-03-05,BR004,60295.4,Mass Market
+C00318,Vivaan Reddy,42,Other,Delhi,Delhi,Salaried,90000,Current,2023-11-20,BR002,232120.45,Affluent
+C00319,Vivaan Joshi,36,Other,Mysuru,Karnataka,Self-Employed,110692,Savings,2024-06-16,BR010,96199.58,Mass Market
+C00320,Riya Rao,43,Other,Nashik,Maharashtra,Retired,90000,Salary,2019-07-30,BR011,104628.04,Affluent
+C00321,Sara Reddy,46,Male,Nashik,Maharashtra,Salaried,124372,Savings,2023-05-28,BR010,85580.86,Mass Market
+C00322,Sai Pawar,47,Other,Kolhapur,Maharashtra,Salaried,90000,Salary,2024-03-30,BR016,231444.13,Affluent
+C00323,Saanvi Jadhav,29,Male,Mumbai,Maharashtra,Professional,161218,Salary,2023-07-12,BR014,70818.37,Mass Market
+C00324,Anika More,19,Female,Mysuru,Karnataka,Salaried,90000,Savings,2024-06-17,BR008,42410.81,Youth
+C00325,Vivaan Kadam,48,Male,Kolhapur,Maharashtra,Retired,90000,Savings,2021-03-11,BR014,51177.4,Mass Market
+C00326,Reyansh Gupta,18,Other,Chennai,Tamil Nadu,Self-Employed,90000,Savings,2018-11-10,BR003,10518.56,Youth
+C00327,Reyansh Patil,18,Male,Surat,Gujarat,Self-Employed,90964,Savings,2022-01-02,BR013,137123.89,Youth
+C00328,Reyansh Verma,43,Other,Ahmedabad,Gujarat,Business Owner,90000,Savings,2016-10-25,BR018,70391.72,Mass Market
+C00329,Kabir Sharma,37,Female,Nashik,Maharashtra,Self-Employed,90000,Salary,2019-09-25,BR007,243462.61,Affluent
+C00330,Ayaan Rao,49,Other,Jaipur,Rajasthan,Salaried,90000,Fixed Deposit,2021-05-15,BR007,74720.42,Mass Market
+C00331,Kabir Singh,40,Male,Mysuru,Karnataka,Professional,90000,Current,2024-09-11,BR018,60009.5,Mass Market
+C00332,Myra Chougule,29,Female,Ahmedabad,Gujarat,Salaried,90000,Savings,2021-10-01,BR016,58402.84,Mass Market
+C00333,Ananya Pawar,61,Female,Kochi,Kerala,Retired,90000,Salary,2020-02-27,BR019,46307.39,Mass Market
+C00334,Anika Verma,45,Other,Indore,Madhya Pradesh,Salaried,129268,Savings,2018-12-04,BR014,153231.78,Affluent
+C00335,Riya Reddy,38,Male,Kolhapur,Maharashtra,Salaried,90000,Savings,2020-04-04,BR018,127845.61,Affluent
+C00336,Myra More,43,Male,Ahmedabad,Gujarat,Professional,97964,Savings,2024-07-23,BR006,121556.86,Affluent
+C00337,Anika More,51,Female,Jaipur,Rajasthan,Student,90000,Savings,2024-01-29,BR018,209801.11,Affluent
+C00338,Vivaan Sharma,40,Male,Ahmedabad,Gujarat,Professional,187473,Savings,2016-10-31,BR005,42135.66,Mass Market
+C00339,Aarav Shah,60,Other,Indore,Madhya Pradesh,Business Owner,90000,Savings,2017-09-10,BR015,43428.26,Mass Market
+C00340,Myra More,31,Female,Bengaluru,Karnataka,Salaried,90000,Current,2022-11-30,BR001,102675.91,Affluent
+C00341,Ishaan Kadam,44,Male,Chennai,Tamil Nadu,Self-Employed,90000,Savings,2021-12-08,BR001,71719.38,Mass Market
+C00342,Vihaan Kulkarni,65,Other,Chennai,Tamil Nadu,Retired,154840,Current,2018-01-04,BR005,103679.42,Affluent
+C00343,Ishaan Singh,38,Female,Nashik,Maharashtra,Salaried,90000,Savings,2019-12-22,BR012,119469.26,Affluent
+C00344,Ayaan Nair,24,Other,Mysuru,Karnataka,Self-Employed,90000,Savings,2023-10-26,BR003,19247.43,Youth
+C00345,Aditya Singh,43,Male,Ahmedabad,Gujarat,Professional,90000,Current,2016-05-09,BR013,49684.63,Mass Market
+C00346,Sai Deshmukh,58,Male,Chennai,Tamil Nadu,Self-Employed,90000,Current,2023-11-18,BR014,22663.25,Mass Market
+C00347,Sara Patil,40,Female,Ahmedabad,Gujarat,Student,106500,Current,2017-01-25,BR007,281290.2,Premium
+C00348,Ishaan Patil,32,Female,Surat,Gujarat,Retired,108366,Salary,2021-05-01,BR009,70911.88,Mass Market
+C00349,Ananya Sharma,35,Female,Surat,Gujarat,Self-Employed,97344,Current,2018-01-04,BR019,123236.22,Affluent
+C00350,Aditya Nair,18,Female,Nagpur,Maharashtra,Student,134874,Current,2020-06-19,BR019,220592.65,Youth
+C00351,Anika Gupta,29,Male,Nashik,Maharashtra,Business Owner,90000,Salary,2023-08-05,BR005,108578.01,Affluent
+C00352,Diya Patil,41,Female,Kochi,Kerala,Professional,90000,Current,2021-08-13,BR014,42731.91,Mass Market
+C00353,Kiara Rao,37,Male,Nashik,Maharashtra,Retired,114119,Savings,2024-08-15,BR011,112970.29,Affluent
+C00354,Myra Reddy,33,Male,Mumbai,Maharashtra,Business Owner,91531,Salary,2021-01-19,BR018,7488.82,Mass Market
+C00355,Saanvi Deshmukh,52,Other,Mysuru,Karnataka,Self-Employed,90000,Current,2023-05-30,BR010,54723.43,Mass Market
+C00356,Arjun Singh,23,Other,Kochi,Kerala,Salaried,90000,Savings,2019-01-02,BR005,185101.84,Youth
+C00357,Aarav Nair,31,Male,Jaipur,Rajasthan,Self-Employed,90000,Savings,2017-01-09,BR012,70436.26,Mass Market
+C00358,Aadhya Chougule,44,Other,Kochi,Kerala,Salaried,90000,Savings,2018-02-06,BR018,26202.4,Mass Market
+C00359,Anika Deshmukh,50,Other,Chennai,Tamil Nadu,Self-Employed,90000,Savings,2019-12-20,BR020,21051.66,Mass Market
+C00360,Aadhya Singh,32,Female,Kochi,Kerala,Salaried,136682,Savings,2019-04-10,BR018,144376.16,Affluent
+C00361,Sai Singh,33,Female,Surat,Gujarat,Professional,90000,Savings,2021-11-04,BR005,56539.34,Mass Market
+C00362,Sai Pawar,64,Male,Kolhapur,Maharashtra,Salaried,90000,Savings,2016-09-16,BR014,103159.68,Affluent
+C00363,Ayaan More,51,Other,Kolhapur,Maharashtra,Self-Employed,90000,Savings,2018-10-27,BR020,59442.59,Mass Market
+C00364,Saanvi Gupta,35,Other,Nashik,Maharashtra,Self-Employed,90000,Savings,2016-01-28,BR013,70984.88,Mass Market
+C00365,Kiara Joshi,47,Male,Kochi,Kerala,Retired,90000,Savings,2020-10-29,BR011,131414.54,Affluent
+C00366,Sai Singh,36,Male,Delhi,Delhi,Professional,90000,Savings,2019-07-10,BR010,14786.05,Mass Market
+C00367,Ayaan Gupta,49,Male,Jaipur,Rajasthan,Student,90000,Savings,2022-06-16,BR009,162495.91,Affluent
+C00368,Reyansh Verma,18,Other,Indore,Madhya Pradesh,Student,188830,Savings,2022-04-28,BR006,65403.32,Youth
+C00369,Ira Shah,52,Male,Ahmedabad,Gujarat,Student,90000,Savings,2024-02-26,BR010,119398.17,Affluent
+C00370,Aadhya More,24,Female,Indore,Madhya Pradesh,Student,90000,Salary,2024-12-03,BR010,338143.31,Youth
+C00371,Saanvi Deshmukh,35,Male,Nashik,Maharashtra,Salaried,90000,Savings,2020-09-29,BR020,146686.68,Affluent
+C00372,Aadhya Kadam,44,Female,Hyderabad,Telangana,Business Owner,90000,Savings,2023-10-04,BR012,97926.14,Mass Market
+C00373,Aditya Kulkarni,69,Female,Jaipur,Rajasthan,Professional,90000,Savings,2023-02-26,BR012,85894.86,Mass Market
+C00374,Saanvi Gupta,51,Male,Nagpur,Maharashtra,Business Owner,109978,Savings,2023-03-27,BR004,189023.05,Affluent
+C00375,Sara Kadam,46,Other,Mumbai,Maharashtra,Salaried,90000,Savings,2024-05-17,BR019,270153.4,Premium
+C00376,Riya Jadhav,23,Female,Nashik,Maharashtra,Self-Employed,90000,Savings,2024-08-29,BR012,39997.78,Youth
+C00377,Vihaan Joshi,37,Male,Mumbai,Maharashtra,Self-Employed,90000,Savings,2016-12-17,BR010,94569.07,Mass Market
+C00378,Diya More,43,Female,Bengaluru,Karnataka,Self-Employed,145443,Savings,2021-06-01,BR015,105116.81,Affluent
+C00379,Vivaan Kulkarni,34,Female,Jaipur,Rajasthan,Student,101747,Savings,2019-05-14,BR011,189392.41,Affluent
+C00380,Ayaan Jadhav,22,Female,Ahmedabad,Gujarat,Salaried,90000,Salary,2024-04-21,BR018,128147.62,Youth
+C00381,Ayaan Singh,34,Other,Nagpur,Maharashtra,Salaried,127597,Savings,2021-03-07,BR006,64858.0,Mass Market
+C00382,Kiara Shah,39,Male,Nagpur,Maharashtra,Business Owner,90000,Savings,2016-04-29,BR019,74047.59,Mass Market
+C00383,Ishaan Deshmukh,23,Other,Mysuru,Karnataka,Self-Employed,90000,Current,2018-04-22,BR004,261870.15,Youth
+C00384,Reyansh Chougule,26,Female,Kochi,Kerala,Retired,90000,Savings,2019-08-28,BR009,13059.72,Mass Market
+C00385,Ananya Rao,29,Male,Ahmedabad,Gujarat,Retired,90000,Savings,2023-03-02,BR020,272014.9,Premium
+C00386,Kiara Mehta,51,Other,Mysuru,Karnataka,Business Owner,90000,Savings,2021-02-18,BR010,443276.34,Premium
+C00387,Ananya Kulkarni,50,Female,Surat,Gujarat,Business Owner,90000,Savings,2017-07-02,BR010,9901.84,Mass Market
+C00388,Saanvi Pawar,67,Other,Pune,Maharashtra,Salaried,90000,Current,2021-09-23,BR005,19607.77,Mass Market
+C00389,Anika Mehta,51,Other,Delhi,Delhi,Self-Employed,229088,Savings,2023-02-16,BR006,221331.81,Affluent
+C00390,Kiara Patil,45,Male,Hyderabad,Telangana,Salaried,90000,Savings,2021-01-21,BR001,144745.52,Affluent
+C00391,Sara More,47,Male,Hyderabad,Telangana,Salaried,90000,Salary,2022-04-19,BR016,79487.96,Mass Market
+C00392,Aditya Verma,37,Female,Mysuru,Karnataka,Student,90000,Savings,2017-11-16,BR008,58422.71,Mass Market
+C00393,Sai Chougule,18,Other,Kolhapur,Maharashtra,Salaried,90000,Savings,2019-03-28,BR016,33160.91,Youth
+C00394,Anika Khan,23,Other,Chennai,Tamil Nadu,Self-Employed,90000,Current,2019-01-02,BR002,222704.67,Youth
+C00395,Vihaan Reddy,49,Male,Kochi,Kerala,Student,90000,Savings,2020-10-07,BR002,33133.41,Mass Market
+C00396,Ira Kulkarni,50,Female,Hyderabad,Telangana,Salaried,90000,Salary,2016-12-22,BR007,61101.61,Mass Market
+C00397,Kiara Pawar,45,Female,Kochi,Kerala,Student,90000,Current,2023-12-21,BR020,79562.68,Mass Market
+C00398,Riya Khan,20,Other,Nagpur,Maharashtra,Student,90000,Salary,2016-08-31,BR009,94449.97,Youth
+C00399,Kabir Nair,18,Other,Delhi,Delhi,Self-Employed,90000,Savings,2023-11-23,BR009,71990.52,Youth
+C00400,Arjun Pawar,45,Female,Indore,Madhya Pradesh,Self-Employed,90000,Salary,2017-01-25,BR009,217795.61,Affluent
+C00401,Ayaan Joshi,39,Other,Indore,Madhya Pradesh,Business Owner,90000,Current,2017-06-27,BR011,80647.09,Mass Market
+C00402,Myra Joshi,45,Other,Indore,Madhya Pradesh,Salaried,90000,Salary,2020-05-27,BR009,75544.21,Mass Market
+C00403,Aditya Singh,28,Other,Ahmedabad,Gujarat,Self-Employed,90000,Savings,2023-02-08,BR009,23811.31,Mass Market
+C00404,Ananya Verma,60,Female,Jaipur,Rajasthan,Professional,90000,Savings,2021-06-22,BR003,42010.54,Mass Market
+C00405,Diya Deshmukh,28,Other,Jaipur,Rajasthan,Professional,97949,Current,2023-10-27,BR013,57759.33,Mass Market
+C00406,Ishaan Gupta,54,Male,Nashik,Maharashtra,Professional,90000,Salary,2021-07-19,BR011,91417.79,Mass Market
+C00407,Ananya Patil,27,Female,Chennai,Tamil Nadu,Business Owner,194820,Current,2021-06-10,BR004,28280.32,Mass Market
+C00408,Sai Chougule,42,Male,Ahmedabad,Gujarat,Student,90000,Savings,2017-05-23,BR001,101827.89,Affluent
+C00409,Kabir Mehta,35,Male,Mysuru,Karnataka,Salaried,90000,Current,2017-06-24,BR003,75739.05,Mass Market
+C00410,Sai Patil,36,Male,Ahmedabad,Gujarat,Salaried,101735,Savings,2023-06-14,BR010,428659.6,Premium
+C00411,Aditya Kulkarni,30,Female,Jaipur,Rajasthan,Student,90000,Savings,2023-05-08,BR007,68143.73,Mass Market
+C00412,Ira Sharma,71,Female,Hyderabad,Telangana,Salaried,90000,Current,2021-10-28,BR011,271384.92,Premium
+C00413,Arjun More,59,Female,Indore,Madhya Pradesh,Salaried,90000,Salary,2023-10-13,BR008,115287.75,Affluent
+C00414,Ananya Khan,59,Male,Mysuru,Karnataka,Salaried,90000,Salary,2017-02-26,BR005,62139.41,Mass Market
+C00415,Arjun Deshmukh,30,Other,Mysuru,Karnataka,Student,90000,Salary,2017-06-29,BR019,43502.69,Mass Market
+C00416,Reyansh Joshi,22,Male,Mumbai,Maharashtra,Business Owner,90000,Savings,2019-12-09,BR020,39498.64,Youth
+C00417,Arjun Kulkarni,41,Other,Ahmedabad,Gujarat,Self-Employed,90000,Savings,2017-02-15,BR013,95292.29,Mass Market
+C00418,Ayaan Iyer,48,Other,Bengaluru,Karnataka,Professional,90000,Savings,2017-07-26,BR003,98641.29,Mass Market
+C00419,Kabir Sharma,53,Other,Nashik,Maharashtra,Self-Employed,90000,Current,2022-10-24,BR010,278746.46,Premium
+C00420,Saanvi Nair,43,Other,Nashik,Maharashtra,Self-Employed,90000,Savings,2024-05-21,BR002,69939.42,Mass Market
+C00421,Saanvi Kulkarni,45,Female,Kochi,Kerala,Professional,90000,Fixed Deposit,2021-07-20,BR016,112533.34,Affluent
+C00422,Diya Gupta,26,Female,Ahmedabad,Gujarat,Business Owner,90000,Savings,2016-02-19,BR013,23600.62,Mass Market
+C00423,Sai More,36,Female,Indore,Madhya Pradesh,Retired,90000,Savings,2022-02-15,BR001,40602.14,Mass Market
+C00424,Vivaan Singh,54,Other,Delhi,Delhi,Salaried,109121,Savings,2016-06-12,BR010,119051.39,Affluent
+C00425,Saanvi Deshmukh,23,Other,Ahmedabad,Gujarat,Student,90000,Salary,2020-09-30,BR018,193006.31,Youth
+C00426,Aditya Jadhav,39,Female,Chennai,Tamil Nadu,Business Owner,214406,Savings,2019-06-23,BR005,100173.03,Affluent
+C00427,Aditya Nair,40,Other,Chennai,Tamil Nadu,Salaried,90000,Current,2024-07-23,BR014,81375.76,Mass Market
+C00428,Aditya Pawar,36,Female,Jaipur,Rajasthan,Professional,90000,Savings,2018-09-28,BR015,157213.79,Affluent
+C00429,Sai Kulkarni,27,Female,Delhi,Delhi,Business Owner,90000,Savings,2024-04-25,BR005,16831.98,Mass Market
+C00430,Sara Jadhav,44,Other,Jaipur,Rajasthan,Salaried,90000,Savings,2019-11-21,BR009,13064.94,Mass Market
+C00431,Vihaan Sharma,43,Male,Nagpur,Maharashtra,Salaried,235896,Salary,2019-01-05,BR014,72776.13,Mass Market
+C00432,Aditya More,48,Male,Kolhapur,Maharashtra,Self-Employed,90000,Savings,2022-06-19,BR017,67567.9,Mass Market
+C00433,Diya Mehta,49,Male,Bengaluru,Karnataka,Salaried,90000,Salary,2017-11-14,BR004,90573.22,Mass Market
+C00434,Sara Sharma,42,Female,Surat,Gujarat,Business Owner,90000,Current,2018-07-24,BR001,161721.97,Affluent
+C00435,Sai Patil,35,Other,Nashik,Maharashtra,Salaried,90000,Savings,2017-09-06,BR014,112331.31,Affluent
+C00436,Ananya Iyer,26,Female,Nashik,Maharashtra,Salaried,90000,Savings,2024-01-29,BR019,72598.88,Mass Market
+C00437,Sai Reddy,52,Other,Bengaluru,Karnataka,Salaried,90000,Current,2016-08-03,BR002,71680.82,Mass Market
+C00438,Kabir Gupta,48,Female,Mysuru,Karnataka,Salaried,128619,Savings,2019-03-02,BR018,114261.88,Affluent
+C00439,Kabir Rao,38,Female,Hyderabad,Telangana,Salaried,90000,Savings,2022-04-28,BR015,31191.75,Mass Market
+C00440,Reyansh Kadam,34,Female,Bengaluru,Karnataka,Business Owner,90000,Savings,2024-08-30,BR005,62970.58,Mass Market
+C00441,Diya Sharma,38,Male,Mumbai,Maharashtra,Professional,90000,Savings,2022-01-27,BR001,69120.11,Mass Market
+C00442,Kabir Kulkarni,44,Female,Kochi,Kerala,Business Owner,90000,Salary,2024-02-26,BR017,15057.43,Mass Market
+C00443,Ishaan Deshmukh,25,Female,Nashik,Maharashtra,Self-Employed,90000,Fixed Deposit,2017-08-06,BR008,27784.79,Youth
+C00444,Ira Deshmukh,45,Other,Surat,Gujarat,Retired,138956,Savings,2020-03-05,BR004,193882.87,Affluent
+C00445,Riya Verma,35,Female,Chennai,Tamil Nadu,Salaried,135930,Salary,2016-11-02,BR014,82366.49,Mass Market
+C00446,Ananya Singh,33,Other,Ahmedabad,Gujarat,Professional,90000,Savings,2018-12-05,BR011,57412.9,Mass Market
+C00447,Arjun Verma,32,Female,Bengaluru,Karnataka,Self-Employed,90000,Savings,2018-04-10,BR005,83154.8,Mass Market
+C00448,Vihaan Kadam,38,Male,Pune,Maharashtra,Salaried,90000,Savings,2020-07-23,BR007,189570.64,Affluent
+C00449,Aditya Mehta,50,Other,Hyderabad,Telangana,Salaried,90000,Savings,2017-05-06,BR010,9479.27,Mass Market
+C00450,Ananya Joshi,50,Female,Indore,Madhya Pradesh,Student,90000,Current,2018-05-30,BR008,61095.14,Mass Market
+C00451,Ishaan Mehta,22,Female,Bengaluru,Karnataka,Self-Employed,90000,Savings,2019-05-09,BR013,112777.28,Youth
+C00452,Vihaan Chougule,47,Female,Indore,Madhya Pradesh,Self-Employed,90000,Salary,2018-10-20,BR005,9201.91,Mass Market
+C00453,Arjun Shah,30,Male,Pune,Maharashtra,Salaried,90000,Salary,2018-06-29,BR012,22401.22,Mass Market
+C00454,Riya Iyer,40,Female,Ahmedabad,Gujarat,Business Owner,90000,Current,2022-07-13,BR001,116242.43,Affluent
+C00455,Aditya Gupta,39,Female,Pune,Maharashtra,Salaried,90000,Current,2017-06-11,BR002,190471.38,Affluent
+C00456,Saanvi More,35,Female,Hyderabad,Telangana,Salaried,90000,Salary,2020-11-09,BR013,34661.53,Mass Market
+C00457,Ishaan Iyer,32,Male,Ahmedabad,Gujarat,Self-Employed,90000,Savings,2018-02-05,BR005,63681.1,Mass Market
+C00458,Kabir More,60,Male,Mumbai,Maharashtra,Business Owner,90000,Current,2023-04-05,BR018,20113.59,Mass Market
+C00459,Aadhya Shah,57,Other,Hyderabad,Telangana,Salaried,90000,Savings,2017-07-16,BR017,42819.2,Mass Market
+C00460,Aarav Singh,51,Other,Nashik,Maharashtra,Business Owner,90000,Salary,2024-11-29,BR012,315151.19,Premium
+C00461,Sara Gupta,46,Male,Hyderabad,Telangana,Self-Employed,90000,Savings,2022-05-05,BR009,410793.76,Premium
+C00462,Ishaan Patil,30,Male,Nagpur,Maharashtra,Salaried,90052,Current,2016-04-30,BR017,92914.41,Mass Market
+C00463,Vihaan Reddy,54,Other,Bengaluru,Karnataka,Student,141326,Fixed Deposit,2017-10-15,BR008,75027.0,Mass Market
+C00464,Vivaan Reddy,28,Other,Kolhapur,Maharashtra,Self-Employed,90000,Salary,2024-04-06,BR013,42524.16,Mass Market
+C00465,Sai Reddy,64,Other,Bengaluru,Karnataka,Professional,90000,Fixed Deposit,2017-12-12,BR011,54597.47,Mass Market
+C00466,Aarav Khan,40,Other,Kochi,Kerala,Student,90000,Savings,2022-08-20,BR019,33614.36,Mass Market
+C00467,Anika Nair,53,Female,Nagpur,Maharashtra,Business Owner,90000,Savings,2021-07-09,BR016,31649.3,Mass Market
+C00468,Aarav Jadhav,44,Male,Mumbai,Maharashtra,Salaried,114936,Savings,2018-06-15,BR001,129983.48,Affluent
+C00469,Ananya Mehta,50,Male,Bengaluru,Karnataka,Professional,90000,Savings,2017-06-18,BR002,23448.26,Mass Market
+C00470,Vihaan Jadhav,57,Male,Mumbai,Maharashtra,Salaried,90000,Current,2017-08-03,BR003,59834.25,Mass Market
+C00471,Vihaan Gupta,55,Male,Bengaluru,Karnataka,Student,90000,Current,2022-07-28,BR011,105314.9,Affluent
+C00472,Myra Gupta,66,Female,Nagpur,Maharashtra,Professional,90000,Salary,2020-11-24,BR018,153625.35,Affluent
+C00473,Ayaan Verma,38,Female,Jaipur,Rajasthan,Professional,90000,Current,2020-01-01,BR013,248394.81,Affluent
+C00474,Aarav Verma,44,Male,Kolhapur,Maharashtra,Student,90000,Savings,2017-12-28,BR019,172474.71,Affluent
+C00475,Ayaan Verma,33,Female,Mumbai,Maharashtra,Salaried,90000,Savings,2022-11-09,BR016,31702.56,Mass Market
+C00476,Ananya Mehta,18,Other,Nagpur,Maharashtra,Salaried,185519,Savings,2019-11-21,BR003,30255.5,Youth
+C00477,Ira Sharma,35,Male,Indore,Madhya Pradesh,Student,90000,Current,2019-10-07,BR007,93519.51,Mass Market
+C00478,Vihaan Sharma,48,Female,Nashik,Maharashtra,Student,96111,Savings,2024-10-28,BR013,45868.69,Mass Market
+C00479,Myra Singh,35,Male,Hyderabad,Telangana,Student,90000,Fixed Deposit,2020-08-22,BR018,59936.87,Mass Market
+C00480,Ayaan Mehta,58,Male,Mysuru,Karnataka,Salaried,90000,Savings,2022-06-25,BR003,131650.01,Affluent
+C00481,Ishaan Kulkarni,46,Female,Kochi,Kerala,Retired,114166,Savings,2019-07-29,BR011,84526.24,Mass Market
+C00482,Anika Deshmukh,21,Male,Nagpur,Maharashtra,Professional,90000,Savings,2016-11-03,BR020,43430.38,Youth
+C00483,Sai Rao,31,Male,Delhi,Delhi,Professional,90000,Current,2020-11-01,BR006,196934.5,Affluent
+C00484,Aadhya Kadam,38,Other,Mumbai,Maharashtra,Salaried,90000,Savings,2018-02-17,BR018,285435.67,Premium
+C00485,Vivaan Singh,41,Other,Kolhapur,Maharashtra,Business Owner,250427,Savings,2017-01-27,BR018,114967.84,Affluent
+C00486,Aadhya Deshmukh,18,Male,Indore,Madhya Pradesh,Self-Employed,90611,Savings,2016-01-16,BR020,99203.31,Youth
+C00487,Kabir Deshmukh,54,Male,Hyderabad,Telangana,Salaried,90000,Savings,2017-11-30,BR004,65462.66,Mass Market
+C00488,Ishaan Deshmukh,22,Other,Kolhapur,Maharashtra,Student,90000,Savings,2023-05-31,BR018,37033.7,Youth
+C00489,Sai Chougule,30,Female,Mysuru,Karnataka,Salaried,90000,Salary,2020-02-22,BR009,278152.17,Premium
+C00490,Riya Patil,43,Female,Hyderabad,Telangana,Self-Employed,90000,Savings,2019-01-05,BR004,104368.39,Affluent
+C00491,Riya Reddy,53,Other,Pune,Maharashtra,Business Owner,90000,Salary,2020-08-22,BR002,65695.54,Mass Market
+C00492,Myra Verma,38,Female,Indore,Madhya Pradesh,Self-Employed,90000,Savings,2022-01-02,BR016,122838.33,Affluent
+C00493,Vivaan Jadhav,36,Other,Kolhapur,Maharashtra,Salaried,90000,Salary,2024-01-04,BR017,35954.38,Mass Market
+C00494,Vihaan Chougule,32,Female,Kochi,Kerala,Business Owner,90000,Fixed Deposit,2017-08-26,BR006,54270.36,Mass Market
+C00495,Aditya Pawar,60,Female,Nashik,Maharashtra,Retired,90000,Savings,2020-09-30,BR005,87530.95,Mass Market
+C00496,Aditya Deshmukh,50,Male,Indore,Madhya Pradesh,Business Owner,90000,Savings,2024-02-26,BR018,17878.48,Mass Market
+C00497,Ira Sharma,18,Other,Mysuru,Karnataka,Self-Employed,119900,Salary,2021-10-29,BR020,47028.71,Youth
+C00498,Arjun Joshi,71,Other,Delhi,Delhi,Self-Employed,90000,Savings,2020-08-24,BR019,84765.26,Mass Market
+C00499,Riya Kulkarni,58,Male,Delhi,Delhi,Student,180475,Salary,2017-03-08,BR018,380485.31,Premium
+C00500,Myra Verma,53,Other,Surat,Gujarat,Salaried,105159,Savings,2020-04-17,BR016,117479.79,Affluent
